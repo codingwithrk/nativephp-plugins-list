@@ -2,7 +2,7 @@
 name: "Mobile OTA"
 author: "Bifrost Technology"
 price: "Free"
-version: "1.0.1"
+version: "1.0.2"
 license: "MIT"
 github: "https://github.com/NativePHP/mobile-ota"
 support: "https://nativephp.com/plugins/nativephp/mobile-ota"

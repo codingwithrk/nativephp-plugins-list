@@ -2,7 +2,7 @@
 name: "Firstlight UI"
 author: "Wojt Janowski"
 price: "Free"
-version: "1.1.1"
+version: "1.2.0"
 license: "MIT"
 github: "https://github.com/firstlightui/nativephp"
 support: "https://nativephp.com/plugins/firstlightui/nativephp"
