@@ -130,6 +130,7 @@ Plugins published and maintained by the NativePHP team (Bifrost Technology & cor
 - [LAN Transfer](plugins/free/protendai-nativephp-lan.md) — Tendai Karuma
 - [Live Activities (Free)](plugins/free/vos-nativephp-live-activities-free.md) — Pauline Vos
 - [Lottie EDGE Component](plugins/free/codypchristian-nativephp-lottie.md) — Cody P Christian
+- [Media](plugins/free/protendai-nativephp-media.md) — Tendai Karuma
 - [Media Library](plugins/free/xlipedc-media-library.md) — Felipe Almeida
 - [Mobile Call Detection](plugins/free/stitch-digital-mobile-call-detection.md) — Stitch Digital
 - [Mobile Document Scanner](plugins/free/ikromjon1998-nativephp-mobile-document-scanner.md) — Ikromjon Ochilov

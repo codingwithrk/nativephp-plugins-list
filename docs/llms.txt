@@ -111,6 +111,7 @@
 - /plugins/free/protendai-nativephp-lan: Tendai Karuma
 - /plugins/free/vos-nativephp-live-activities-free: Pauline Vos
 - /plugins/free/codypchristian-nativephp-lottie: Cody P Christian
+- /plugins/free/protendai-nativephp-media: Tendai Karuma
 - /plugins/free/xlipedc-media-library: Felipe Almeida
 - /plugins/free/stitch-digital-mobile-call-detection: Stitch Digital
 - /plugins/free/ikromjon1998-nativephp-mobile-document-scanner: Ikromjon Ochilov

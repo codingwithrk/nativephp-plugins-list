@@ -9949,6 +9949,41 @@ Supports both local asset paths and HTTPS URLs as the `src` value.
 
 ---
 
+# Media
+
+> Tendai Karuma
+
+<div class="plugin-info"><div class="pi-meta"><span class="pi-item"><span class="pi-label">Author</span><span class="pi-value">Tendai Karuma</span></span><span class="pi-item"><span class="pi-label">Plugin Type</span><span class="pi-badge pi-badge-community">Community Plugin</span></span><span class="pi-item"><span class="pi-label">Price</span><span class="pi-badge pi-badge-free">Free</span></span><span class="pi-item"><span class="pi-label">Version</span><span class="pi-value">v1.0.0</span></span><span class="pi-item"><span class="pi-label">License</span><span class="pi-value">MIT</span></span></div><div class="pi-compat"><span class="pi-chip"><span class="pi-chip-label">NativePHP</span><span class="pi-chip-value">^4.0</span></span><span class="pi-chip"><span class="pi-chip-label">iOS</span><span class="pi-chip-value">16.0+</span></span><span class="pi-chip"><span class="pi-chip-label">Android</span><span class="pi-chip-value">29+</span></span></div><div class="pi-links"><a href="https://github.com/protendai/nativephp-media" class="pi-link" target="_blank" rel="noopener">GitHub →</a></div></div>
+
+# Media
+
+Background audio and video playback for NativePHP Mobile — Media3 MediaSessionService on Android, AVPlayer on iOS — with lock-screen controls, queues, picture-in-picture, and optional access to the device media library.
+
+> **`native:jump` is not sufficient** — rebuild with `php artisan native:run` after installing (native code must compile in).
+>
+> **Device library access** — set `NATIVEPHP_MEDIA_LIBRARY=true` (or `audio` / `video`) in `.env` and rebuild, or publish the config with `php artisan vendor:publish --tag=nativephp-media-config`.
+
+## Features
+
+- **Background playback** — continues when the app is backgrounded; Media3 MediaSessionService (Android), AVPlayer (iOS)
+- **Lock screen & system controls** — lock screen, notification, Control Center, Bluetooth/headset, and Android 13+ media resume card
+- **Queue management** — next/previous/skip-to, shuffle, repeat (off/one/all), and playback speed 0.25×–3×
+- **Per-item resume** — automatically resumes each item from where it was last stopped
+- **Interruption handling** — pauses on incoming calls and when headphones are unplugged
+- **Video player** — full-screen with picture-in-picture; gesture-based on Android, AVPlayerViewController on iOS
+- **Device media library** — opt-in listing of local music and video with titles, artists, and durations
+- **Media probing** — tags, duration, dimensions, and embedded cover art from local or remote files
+
+## Installation
+
+```bash
+composer require protendai/nativephp-media
+php artisan native:plugin:register protendai/nativephp-media
+php artisan native:run
+```
+
+---
+
 # Media Library
 
 > Felipe Almeida
