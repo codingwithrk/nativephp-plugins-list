@@ -3367,6 +3367,42 @@ php artisan native:install android --force
 
 ---
 
+# Background Remover
+
+> PARqore
+
+<div class="plugin-info"><div class="pi-meta"><span class="pi-item"><span class="pi-label">Author</span><span class="pi-value">PARqore</span></span><span class="pi-item"><span class="pi-label">Plugin Type</span><span class="pi-badge pi-badge-community">Community Plugin</span></span><span class="pi-item"><span class="pi-label">Price</span><span class="pi-badge pi-badge-paid">$99</span></span><span class="pi-item"><span class="pi-label">Version</span><span class="pi-value">v1.0.0</span></span><span class="pi-item"><span class="pi-label">License</span><span class="pi-value">Proprietary</span></span></div><div class="pi-compat"><span class="pi-chip"><span class="pi-chip-label">NativePHP</span><span class="pi-chip-value">^4.6.1</span></span><span class="pi-chip"><span class="pi-chip-label">PHP</span><span class="pi-chip-value">^8.2</span></span><span class="pi-chip"><span class="pi-chip-label">iOS</span><span class="pi-chip-value">17.0+</span></span><span class="pi-chip"><span class="pi-chip-label">Android</span><span class="pi-chip-value">26+</span></span></div><div class="pi-links"><a href="https://nativephp.com/plugins/parqore/background-remover" class="pi-link pi-link-buy" target="_blank" rel="noopener">Buy on NativePHP →</a></div></div>
+
+# Background Remover
+
+On-device background removal for NativePHP Mobile — cuts a subject (person, pet, product) from a photo using Apple Vision on iOS and Google ML Kit on Android, returning a transparent PNG or solid-colour fill. Photos never leave the device; no server, API key, or per-image fee.
+
+## Features
+
+- **Subject and person modes** — Vision on iOS 17+ and ML Kit Subject Segmentation on Android; Vision person segmentation on iOS and ML Kit Selfie Segmentation on Android
+- **Transparent PNG or solid fill** — optional background colour replacement
+- **Optional mask output** — black-and-white mask and crop to subject's bounding box
+- **Fully native** — no web view, no app permissions required
+- **Non-blocking API** — `remove()` returns a job ID; results arrive as `BackgroundRemoved` / `BackgroundRemovalFailed` events
+- **Input handling** — photos decoded at configurable `max_image_dimension` (default 4096 px) with EXIF orientation applied
+- **`support()` check** — queries readiness for subject mode, person mode, and model-downloading status
+- **Testing** — `BackgroundRemover::fake()` for app tests
+- **Cleanup** — `purgeTemporaryFiles()`
+- **Android model download** — Google Play services downloads the subject model on first use
+
+## Installation
+
+```bash
+composer config repositories.nativephp-plugins composer https://plugins.nativephp.com
+composer config http-basic.plugins.nativephp.com your@email.com your-license-key
+php artisan vendor:publish --tag=nativephp-plugins-provider
+composer require parqore/background-remover
+php artisan native:plugin:register parqore/background-remover
+php artisan native:run
+```
+
+---
+
 # Consent
 
 > Molly Klein (The Firsthand Co.)
@@ -5802,6 +5838,44 @@ php artisan native:plugin:register nativecodeforge/nativephp-timepicker
 
 ---
 
+# Utsutsu
+
+> Houssem BEN ABDALLAH
+
+<div class="plugin-info"><div class="pi-meta"><span class="pi-item"><span class="pi-label">Author</span><span class="pi-value">Houssem BEN ABDALLAH</span></span><span class="pi-item"><span class="pi-label">Plugin Type</span><span class="pi-badge pi-badge-community">Community Plugin</span></span><span class="pi-item"><span class="pi-label">Price</span><span class="pi-badge pi-badge-paid">$29</span></span><span class="pi-item"><span class="pi-label">Version</span><span class="pi-value">v0.3.1</span></span><span class="pi-item"><span class="pi-label">License</span><span class="pi-value">Proprietary</span></span></div><div class="pi-compat"><span class="pi-chip"><span class="pi-chip-label">NativePHP</span><span class="pi-chip-value">^4.0</span></span><span class="pi-chip"><span class="pi-chip-label">PHP</span><span class="pi-chip-value">^8.3</span></span><span class="pi-chip"><span class="pi-chip-label">iOS</span><span class="pi-chip-value">18.2+</span></span><span class="pi-chip"><span class="pi-chip-label">Android</span><span class="pi-chip-value">26+</span></span></div><div class="pi-links"><a href="https://nativephp.com/plugins/alpine-ronin/nativephp-utsutsu" class="pi-link pi-link-buy" target="_blank" rel="noopener">Buy on NativePHP →</a></div></div>
+
+# Utsutsu
+
+Augmented reality for NativePHP Mobile — place sticky notes and 3D models in the real world, persist them between launches, and drive sessions from Laravel. ARKit + RealityKit on iOS; ARCore + SceneView on Android. Works offline with no cloud account required.
+
+> **Android real-device testing** — ARCore on a physical Android device has not yet been verified by the author.
+
+## Features
+
+- **Quick Look** — show a 3D model with one call: AR Quick Look on iOS, Scene Viewer on Android
+- **World-tracking sessions** — plane detection, coaching overlay, and tap-to-place
+- **Note anchors** — coloured sticky notes sized in metres; sticky style on iOS
+- **Model anchors** — `.usdz`/`.reality` on iOS, `.glb` on Android, from a local file or cached HTTPS URL
+- **Live editing** — update anchors from PHP while a session is running
+- **Persistence** — scene saved and restored on next launch, fully offline
+- **Offscreen arrows** — arrows pointing to notes outside the viewport (iOS)
+- **LiDAR scene reconstruction** — mesh reconstruction on LiDAR-equipped devices (iOS)
+- **Customisable UI** — on-screen text; camera permission copy ships in English and French
+- **Multiple entry points** — Laravel events, builder callbacks, and a JavaScript API for web view and Inertia front ends
+
+## Installation
+
+```bash
+composer config repositories.nativephp-plugins composer https://plugins.nativephp.com
+composer config http-basic.plugins.nativephp.com your@email.com your-license-key
+php artisan vendor:publish --tag=nativephp-plugins-provider
+composer require alpine-ronin/nativephp-utsutsu
+php artisan native:plugin:register alpine-ronin/nativephp-utsutsu
+php artisan native:run
+```
+
+---
+
 # Video Rooms
 
 > Paul (PARTek)
@@ -7322,6 +7396,42 @@ import { onAppForegrounded, onAppBackgrounded, Events } from '@djurovicigoor/app
 
 # Support
 For questions or issues, email djurovic.igoor@gmail.com
+
+---
+
+# App Shortcuts
+
+> Wojt Janowski
+
+<div class="plugin-info"><div class="pi-meta"><span class="pi-item"><span class="pi-label">Author</span><span class="pi-value">Wojt Janowski</span></span><span class="pi-item"><span class="pi-label">Plugin Type</span><span class="pi-badge pi-badge-community">Community Plugin</span></span><span class="pi-item"><span class="pi-label">Price</span><span class="pi-badge pi-badge-free">Free</span></span><span class="pi-item"><span class="pi-label">Version</span><span class="pi-value">v1.0.0</span></span><span class="pi-item"><span class="pi-label">License</span><span class="pi-value">MIT</span></span></div><div class="pi-compat"><span class="pi-chip"><span class="pi-chip-label">NativePHP</span><span class="pi-chip-value">^4.9</span></span><span class="pi-chip"><span class="pi-chip-label">PHP</span><span class="pi-chip-value">^8.4</span></span><span class="pi-chip"><span class="pi-chip-label">iOS</span><span class="pi-chip-value">18.0+</span></span><span class="pi-chip"><span class="pi-chip-label">Android</span><span class="pi-chip-value">26+</span></span></div><div class="pi-links"><a href="https://github.com/firstlightui/app-shortcuts" class="pi-link" target="_blank" rel="noopener">GitHub →</a></div></div>
+
+# App Shortcuts
+
+Open a screen or run a PHP action from Siri, Spotlight, the Shortcuts app, the app icon on iOS, and launcher shortcuts on Android — all configured from `config/app-shortcuts.php`.
+
+> **Android voice (Gemini/AppFunctions)** is not yet supported.
+>
+> **Queued actions in classic runtime** run on the next launch, not immediately.
+
+## Features
+
+- **Shortcut definitions** — each shortcut opens a named route or runs an invokable PHP action class
+- **iOS** — every shortcut works in Spotlight and the Shortcuts app and with the Action button; up to 10 answer Siri phrases; up to 4 appear in the app icon long-press menu
+- **Android** — up to 4 long-press shortcuts, pinneable to the home screen
+- **Background actions** — PHP runs without opening the app; reply is spoken by Siri or shown as an Android toast
+- **Runtime shortcuts** — `AppShortcuts::push()`, `remove()`, and `clear()` for dynamic shortcuts (long-press menu only)
+- **`ActionRan` event** — open screens can refresh after a background action runs
+- **Middleware support** — route shortcuts pass through route middleware, e.g. `app-guard`'s `app-lock`
+- **Lock requirement** — `requires_unlock` guards routes behind sign-in (default: on)
+
+## Installation
+
+```bash
+composer require firstlightui/app-shortcuts
+php artisan native:plugin:register firstlightui/app-shortcuts
+php artisan vendor:publish --tag=app-shortcuts-config
+php artisan native:run
+```
 
 ---
 
@@ -12840,6 +12950,48 @@ NativeFetch::post('https://api.example.com/items', body: [
 
 // Download a file
 NativeFetch::download('https://example.com/report.pdf', to: '/local/path/report.pdf');
+```
+
+---
+
+# NativeWatch
+
+> Matilde Enevoldsen
+
+<div class="plugin-info"><div class="pi-meta"><span class="pi-item"><span class="pi-label">Author</span><span class="pi-value">Matilde Enevoldsen</span></span><span class="pi-item"><span class="pi-label">Plugin Type</span><span class="pi-badge pi-badge-community">Community Plugin</span></span><span class="pi-item"><span class="pi-label">Price</span><span class="pi-badge pi-badge-free">Free</span></span><span class="pi-item"><span class="pi-label">Version</span><span class="pi-value">v0.2.3</span></span><span class="pi-item"><span class="pi-label">License</span><span class="pi-value">MIT</span></span></div><div class="pi-compat"><span class="pi-chip"><span class="pi-chip-label">NativePHP</span><span class="pi-chip-value">^4.0</span></span><span class="pi-chip"><span class="pi-chip-label">PHP</span><span class="pi-chip-value">^8.4</span></span><span class="pi-chip"><span class="pi-chip-label">Laravel</span><span class="pi-chip-value">^11|^12|^13</span></span><span class="pi-chip"><span class="pi-chip-label">iOS</span><span class="pi-chip-value">17.0+</span></span><span class="pi-chip"><span class="pi-chip-label">Android</span><span class="pi-chip-value">26+</span></span></div><div class="pi-links"><a href="https://github.com/zinxan/native.mobile" class="pi-link" target="_blank" rel="noopener">GitHub →</a></div></div>
+
+# NativeWatch
+
+Error tracking for NativePHP iOS and Android apps — reports Laravel exceptions, native UI errors, and native crashes to the NativeWatch service with device context, breadcrumbs, and an on-device delivery queue. Reporting is denied by default until the user consents.
+
+> **NativeWatch account required.** A free tier is available; paid tiers are at [native.watch/#pricing](https://native.watch/#pricing).
+>
+> **`.env` required:** Set `NATIVEWATCH_ENABLED`, `NATIVEWATCH_REQUIRE_CONSENT`, `NATIVEWATCH_KEY`, and `NATIVEWATCH_URL`.
+
+## Features
+
+- **Automatic exception reporting** — Laravel exceptions after user consent; opt-in native UI errors via `ReportsNativeUiErrors` trait
+- **Manual capture** — `captureException()`, `captureMessage()`, and `addBreadcrumb()`
+- **Native crash capture** — KSCrash on iOS (fatal Swift failures, MetricKit diagnostics); JVM exception handling on Android, plus ApplicationExitInfo for historical ANR/NDK reports on Android 11+
+- **On-device outbox** — bounded queue with retry after failed delivery
+- **Consent controls** — withdrawal clears pending reports; already-sent events are not recalled
+- **dSYM symbolication** — `php artisan nativewatch:symbols` for CI dSYM upload
+- **Release tracking** — `php artisan nativewatch:release` with `NATIVEWATCH_RELEASE_TOKEN` CI secret
+
+## Installation
+
+```bash
+composer require zinxan/native-mobile
+php artisan vendor:publish --tag=nativephp-plugins-provider
+php artisan native:plugin:register zinxan/native-mobile
+php artisan config:clear
+php artisan native:run
+```
+
+Optionally publish config (sampling, scrubbing, activity):
+
+```bash
+php artisan vendor:publish --tag=nativewatch-config
 ```
 
 ---

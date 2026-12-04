@@ -47,6 +47,7 @@ Plugins published and maintained by the NativePHP team (Bifrost Technology & cor
 - [App Icons](plugins/paid/firsthand-nativephp-app-icons.md) — Molly Klein (The Firsthand Co.)
 - [Apple Intelligence Foundation Models](plugins/paid/weswecan-nativephp-mobile-apple-intelligence-foundation-models.md) — weswecan
 - [Background Geofencing](plugins/paid/all1web-nativephp-geofence.md) — Neo Nos
+- [Background Remover](plugins/paid/parqore-background-remover.md) — PARqore
 - [Consent](plugins/paid/firsthand-nativephp-consent.md) — Molly Klein (The Firsthand Co.)
 - [DatePicker](plugins/paid/nativecodeforge-nativephp-datepicker.md) — camiant
 - [Document Intelligence](plugins/paid/partek-document-intelligence.md) — Paul (PARTek)
@@ -90,6 +91,7 @@ Plugins published and maintained by the NativePHP team (Bifrost Technology & cor
 - [Tether Client](plugins/paid/tether-nativephp-client.md) — Lukas Rakauskas
 - [Text to Speech](plugins/paid/partek-text-to-speech.md) — Paul (PARTek)
 - [TimePicker](plugins/paid/nativecodeforge-nativephp-timepicker.md) — camiant
+- [Utsutsu](plugins/paid/alpine-ronin-nativephp-utsutsu.md) — Houssem BEN ABDALLAH
 - [Video Rooms](plugins/paid/partek-video-rooms.md) — Paul (PARTek)
 - [Wallet](plugins/paid/firsthand-nativephp-wallet.md) — Molly Klein (The Firsthand Co.)
 - [Wallet Passes](plugins/paid/partek-wallet-passes.md) — Paul (PARTek)
@@ -104,6 +106,7 @@ Plugins published and maintained by the NativePHP team (Bifrost Technology & cor
 - [Android Launcher](plugins/free/kevinbatdorf-nativephp-launcher.md) — Kevin Batdorf
 - [App Guard](plugins/free/firstlightui-app-guard.md) — Wojt Janowski
 - [App Lifecycle](plugins/free/djurovicigoor-app-lifecycle.md) — Igor Djurovic
+- [App Shortcuts](plugins/free/firstlightui-app-shortcuts.md) — Wojt Janowski
 - [Audio](plugins/free/theunwindfront-nativephp-audio.md) — Sagar Pansuriya
 - [Charts](plugins/free/smronju-nativephp-charts.md) — Mohammad Shoriful Islam Ronju
 - [Confetti Celebration](plugins/free/noehassiel-confetti.md) — noehassiel
@@ -148,6 +151,7 @@ Plugins published and maintained by the NativePHP team (Bifrost Technology & cor
 - [NativePHP Billing](plugins/free/protendai-nativephp-billing.md) — Tendai Karuma
 - [NativePHP Charts](plugins/free/donmanueldev-nativephp-charts.md) — donmanueldev
 - [NativePHP Fetch](plugins/free/victorycodedev-nativephp-fetch.md) — Efekpogua Victory
+- [NativeWatch](plugins/free/zinxan-native-mobile.md) — Matilde Enevoldsen
 - [No Screenshot](plugins/free/codingwithrk-no-screenshot.md) — CodingwithRK
 - [Offline Sync](plugins/free/kromaric-offlinesync.md) — Kromaric
 - [Package Info](plugins/free/codingwithrk-package-info.md) — CodingwithRK

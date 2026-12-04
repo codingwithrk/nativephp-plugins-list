@@ -33,6 +33,7 @@
 - /plugins/paid/firsthand-nativephp-app-icons: Molly Klein (The Firsthand Co.)
 - /plugins/paid/weswecan-nativephp-mobile-apple-intelligence-foundation-models: weswecan
 - /plugins/paid/all1web-nativephp-geofence: Neo Nos
+- /plugins/paid/parqore-background-remover: PARqore
 - /plugins/paid/firsthand-nativephp-consent: Molly Klein (The Firsthand Co.)
 - /plugins/paid/nativecodeforge-nativephp-datepicker: camiant
 - /plugins/paid/partek-document-intelligence: Paul (PARTek)
@@ -76,6 +77,7 @@
 - /plugins/paid/tether-nativephp-client: Lukas Rakauskas
 - /plugins/paid/partek-text-to-speech: Paul (PARTek)
 - /plugins/paid/nativecodeforge-nativephp-timepicker: camiant
+- /plugins/paid/alpine-ronin-nativephp-utsutsu: Houssem BEN ABDALLAH
 - /plugins/paid/partek-video-rooms: Paul (PARTek)
 - /plugins/paid/firsthand-nativephp-wallet: Molly Klein (The Firsthand Co.)
 - /plugins/paid/partek-wallet-passes: Paul (PARTek)
@@ -85,6 +87,7 @@
 - /plugins/free/kevinbatdorf-nativephp-launcher: Kevin Batdorf
 - /plugins/free/firstlightui-app-guard: Wojt Janowski
 - /plugins/free/djurovicigoor-app-lifecycle: Igor Djurovic
+- /plugins/free/firstlightui-app-shortcuts: Wojt Janowski
 - /plugins/free/theunwindfront-nativephp-audio: Sagar Pansuriya
 - /plugins/free/smronju-nativephp-charts: Mohammad Shoriful Islam Ronju
 - /plugins/free/noehassiel-confetti: noehassiel
@@ -129,6 +132,7 @@
 - /plugins/free/protendai-nativephp-billing: Tendai Karuma
 - /plugins/free/donmanueldev-nativephp-charts: donmanueldev
 - /plugins/free/victorycodedev-nativephp-fetch: Efekpogua Victory
+- /plugins/free/zinxan-native-mobile: Matilde Enevoldsen
 - /plugins/free/codingwithrk-no-screenshot: CodingwithRK
 - /plugins/free/kromaric-offlinesync: Kromaric
 - /plugins/free/codingwithrk-package-info: CodingwithRK
