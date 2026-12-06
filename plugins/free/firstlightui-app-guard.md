@@ -2,7 +2,7 @@
 name: "App Guard"
 author: "Wojt Janowski"
 price: "Free"
-version: "1.0.3"
+version: "1.1.0"
 license: "MIT"
 github: "https://github.com/firstlightui/app-guard"
 support: "https://nativephp.com/plugins/firstlightui/app-guard"
