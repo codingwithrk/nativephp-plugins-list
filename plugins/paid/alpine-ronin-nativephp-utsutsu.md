@@ -2,7 +2,7 @@
 name: "Utsutsu"
 author: "Houssem BEN ABDALLAH"
 price: "$29"
-version: "0.3.1"
+version: "0.3.2"
 license: "Proprietary"
 source: "https://nativephp.com/plugins/alpine-ronin/nativephp-utsutsu"
 support: "https://nativephp.com/plugins/alpine-ronin/nativephp-utsutsu"

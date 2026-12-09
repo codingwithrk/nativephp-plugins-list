@@ -2,7 +2,7 @@
 name: "NativeWatch"
 author: "Matilde Enevoldsen"
 price: "Free"
-version: "0.2.3"
+version: "0.2.4"
 license: "MIT"
 github: "https://github.com/zinxan/native.mobile"
 support: "https://nativephp.com/plugins/zinxan/native-mobile"
