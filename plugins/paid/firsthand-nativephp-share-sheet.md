@@ -2,7 +2,7 @@
 name: "Share Sheet"
 author: "Molly Klein (The Firsthand Co.)"
 price: "$49"
-version: "1.0.2"
+version: "1.0.3"
 license: "Proprietary"
 source: "https://nativephp.com/plugins/firsthand/nativephp-share-sheet"
 support: "https://nativephp.com/plugins/firsthand/nativephp-share-sheet"
