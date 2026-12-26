@@ -4850,6 +4850,44 @@ php artisan native:run
 
 ---
 
+# Persistent Store
+
+> JVDLUK
+
+<div class="plugin-info"><div class="pi-meta"><span class="pi-item"><span class="pi-label">Author</span><span class="pi-value">JVDLUK</span></span><span class="pi-item"><span class="pi-label">Plugin Type</span><span class="pi-badge pi-badge-community">Community Plugin</span></span><span class="pi-item"><span class="pi-label">Price</span><span class="pi-badge pi-badge-paid">$29</span></span><span class="pi-item"><span class="pi-label">Version</span><span class="pi-value">v1.0.0</span></span><span class="pi-item"><span class="pi-label">License</span><span class="pi-value">Proprietary</span></span></div><div class="pi-compat"><span class="pi-chip"><span class="pi-chip-label">NativePHP</span><span class="pi-chip-value">^4.0</span></span><span class="pi-chip"><span class="pi-chip-label">iOS</span><span class="pi-chip-value">13.0+</span></span><span class="pi-chip"><span class="pi-chip-label">Android</span><span class="pi-chip-value">24+</span></span></div><div class="pi-links"><a href="https://nativephp.com/plugins/jvdluk/persistent-store" class="pi-link pi-link-buy" target="_blank" rel="noopener">Buy on NativePHP →</a></div></div>
+
+# Persistent Store
+
+Small key-value storage that survives app deletion and moves to a new device — iCloud key-value storage on iOS, Google Block Store on Android — behind one PHP facade. Not a database.
+
+> **iOS setup required:** Enable iCloud on the App ID in the Apple Developer portal and regenerate provisioning profiles before deploying.
+>
+> **Limits:** 64-character keys, 4096-byte values, 16 keys per app.
+
+## Features
+
+- **`put`, `get`, `all`, `forget`** — string values; arrays stored as JSON
+- **Survives uninstall** — values persist across uninstall and reinstall
+- **Cross-device sync** — values migrate to a new device (iCloud on iOS, Google encrypted backup on Android)
+- **iPhone ↔ iPad live sync** — `ValuesChangedExternally` event fires when another device writes (iOS)
+- **`status()`** — reports the backend and whether values leave the device
+- **No permissions** — no runtime permission prompts
+- **Testing** — Pest/FakeBridge test assertions included
+
+## Installation
+
+```bash
+composer config repositories.nativephp-plugins composer https://plugins.nativephp.com
+composer config http-basic.plugins.nativephp.com your@email.com your-license-key
+php artisan vendor:publish --tag=nativephp-plugins-provider
+composer require jvdluk/persistent-store
+php artisan native:plugin:register jvdluk/persistent-store
+php artisan native:install --force
+php artisan native:run
+```
+
+---
+
 # Picture in Picture
 
 > Molly Klein (The Firsthand Co.)
@@ -7092,6 +7130,43 @@ php artisan native:plugin:register kevinbatdorf/nativephp-launcher
 ```
 
 After install, your app will appear in Android's home-app picker. Call `Launcher::openHomeSettings()` to take the user directly there.
+
+---
+
+# APK Updater
+
+> goldrak (HomeSide)
+
+<div class="plugin-info"><div class="pi-meta"><span class="pi-item"><span class="pi-label">Author</span><span class="pi-value">goldrak (HomeSide)</span></span><span class="pi-item"><span class="pi-label">Plugin Type</span><span class="pi-badge pi-badge-community">Community Plugin</span></span><span class="pi-item"><span class="pi-label">Price</span><span class="pi-badge pi-badge-free">Free</span></span><span class="pi-item"><span class="pi-label">Version</span><span class="pi-value">v1.0.0</span></span><span class="pi-item"><span class="pi-label">License</span><span class="pi-value">MIT</span></span></div><div class="pi-compat"><span class="pi-chip"><span class="pi-chip-label">NativePHP</span><span class="pi-chip-value">^4.6</span></span><span class="pi-chip"><span class="pi-chip-label">PHP</span><span class="pi-chip-value">^8.2</span></span><span class="pi-chip"><span class="pi-chip-label">Android</span><span class="pi-chip-value">29+</span></span></div><div class="pi-links"><a href="https://github.com/HomeSideApp/nativephp-apk-updater" class="pi-link" target="_blank" rel="noopener">GitHub →</a></div></div>
+
+# APK Updater
+
+Self-hosted APK updater for NativePHP Mobile on Android — the app downloads its own APK, verifies the SHA-256 checksum, and hands the file to the system installer. No Play Store, no Bifrost, no third-party service. **Android only.**
+
+> **User consent required:** Android still requires the user to allow installs from the app; silent install is not supported.
+>
+> **Install unknown apps:** Call `openInstallSettings()` to send users to the system screen if the permission is not yet granted.
+
+## Features
+
+- **Async download** — Android's DownloadManager keeps downloading in the background and shows its own notification
+- **SHA-256 verification** — mismatched files are deleted before the installer sees them
+- **Progress polling** — query download status and progress (0–100)
+- **System installer** — temporary content URI read grant handed to the installer
+- **`openInstallSettings()`** — deep-links to the "install unknown apps" system screen
+- **Typed errors** — `checksum_mismatch`, `unknown_sources_disabled`, `no_installer` returned as data, not exceptions
+- **JavaScript bridge** — Facade + JS exports for Inertia and Vue/React front ends
+- **Testing** — Pest/NativePHP test helper macros
+- **Single permission** — only `android.permission.REQUEST_INSTALL_PACKAGES`, declared in `nativephp.json`
+
+## Installation
+
+```bash
+composer require homeside/nativephp-apk-updater
+php artisan vendor:publish --tag=nativephp-plugins-provider
+php artisan native:plugin:register homeside/nativephp-apk-updater
+php artisan native:run
+```
 
 ---
 
@@ -13754,6 +13829,46 @@ public function handlePackageInfoRetrieved(PackageInfoData $info): void
 ## Support
 
 For questions or issues, email [connect@codingwithrk.com](mailto:connect@codingwithrk.com)
+
+---
+
+# Parallax
+
+> MatseVH
+
+<div class="plugin-info"><div class="pi-meta"><span class="pi-item"><span class="pi-label">Author</span><span class="pi-value">MatseVH</span></span><span class="pi-item"><span class="pi-label">Plugin Type</span><span class="pi-badge pi-badge-community">Community Plugin</span></span><span class="pi-item"><span class="pi-label">Price</span><span class="pi-badge pi-badge-free">Free</span></span><span class="pi-item"><span class="pi-label">Version</span><span class="pi-value">v1.0.0</span></span><span class="pi-item"><span class="pi-label">License</span><span class="pi-value">MIT</span></span></div><div class="pi-compat"><span class="pi-chip"><span class="pi-chip-label">NativePHP</span><span class="pi-chip-value">^4.0</span></span><span class="pi-chip"><span class="pi-chip-label">iOS</span><span class="pi-chip-value">17.0+</span></span><span class="pi-chip"><span class="pi-chip-label">Android</span><span class="pi-chip-value">26+</span></span></div><div class="pi-links"><a href="https://github.com/Matse2005/nativephp-parallax" class="pi-link" target="_blank" rel="noopener">GitHub →</a></div></div>
+
+# Parallax
+
+A native `<native:parallax>` container whose children scroll slower than the page — position is read natively each frame with no PHP scroll events. Ideal for hero images on detail pages.
+
+> **Jump preview** — the renderer compiles into app builds, so the parallax element is invisible in the Jump preview app.
+
+## Features
+
+- **`speed` attribute** (default `0.5`) — fraction of scroll the children follow; `1` scrolls with the page, `0` stands still
+- **`stretch` attribute** (default `true`, iOS only) — pulling down past the top stretches the children upward
+- **Clip at bottom** — children slide out from under the container's bottom edge
+- **No PHP scroll events** — position is polled natively each frame
+- **Overlay tip** — fades and overlays go beside the container in a `stack`, not inside it, so they scroll at full speed
+
+## Usage
+
+```blade
+<native:scroll-view class="w-full flex-1">
+    <native:parallax speed="0.5" class="w-full h-[520px]">
+        <native:image :src="$poster" fit="cover" class="w-full h-full" />
+    </native:parallax>
+</native:scroll-view>
+```
+
+## Installation
+
+```bash
+composer require shortdramadb/nativephp-parallax
+php artisan native:plugin:register shortdramadb/nativephp-parallax
+php artisan native:run
+```
 
 ---
 

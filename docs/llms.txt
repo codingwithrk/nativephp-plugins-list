@@ -63,6 +63,7 @@
 - /plugins/paid/codypchristian-nativephp-nsfw-checker: Cody P Christian
 - /plugins/paid/weswecan-nativephp-mobile-osc: weswecan
 - /plugins/paid/partek-passkeys: Paul (PARTek)
+- /plugins/paid/jvdluk-persistent-store: JVDLUK
 - /plugins/paid/firsthand-nativephp-pip: Molly Klein (The Firsthand Co.)
 - /plugins/paid/partek-print-studio: Paul (PARTek)
 - /plugins/paid/jvdluk-pro-vibration: JVDLUK
@@ -85,6 +86,7 @@
 - /plugins/free/blessedzulu-nativephp-admob: Blessed Zulu
 - /plugins/free/bhargavdetroja-nativephp-all-permission-handle: Bhargav Detroja
 - /plugins/free/kevinbatdorf-nativephp-launcher: Kevin Batdorf
+- /plugins/free/homeside-nativephp-apk-updater: goldrak (HomeSide)
 - /plugins/free/firstlightui-app-guard: Wojt Janowski
 - /plugins/free/djurovicigoor-app-lifecycle: Igor Djurovic
 - /plugins/free/firstlightui-app-shortcuts: Wojt Janowski
@@ -136,6 +138,7 @@
 - /plugins/free/codingwithrk-no-screenshot: CodingwithRK
 - /plugins/free/kromaric-offlinesync: Kromaric
 - /plugins/free/codingwithrk-package-info: CodingwithRK
+- /plugins/free/shortdramadb-nativephp-parallax: MatseVH
 - /plugins/free/bhargavdetroja-nativephp-play-games-services: Bhargav Detroja
 - /plugins/free/fatlum-nativephp-push: Fatlum Gjinofci
 - /plugins/free/guppylab-plugin-push: guppylab

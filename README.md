@@ -77,6 +77,7 @@ Plugins published and maintained by the NativePHP team (Bifrost Technology & cor
 - [NSFW Content Checker](plugins/paid/codypchristian-nativephp-nsfw-checker.md) — Cody P Christian
 - [Open Sound Control (OSC)](plugins/paid/weswecan-nativephp-mobile-osc.md) — weswecan
 - [Passkeys](plugins/paid/partek-passkeys.md) — Paul (PARTek)
+- [Persistent Store](plugins/paid/jvdluk-persistent-store.md) — JVDLUK
 - [Picture in Picture](plugins/paid/firsthand-nativephp-pip.md) — Molly Klein (The Firsthand Co.)
 - [Print Studio](plugins/paid/partek-print-studio.md) — Paul (PARTek)
 - [ProVibration](plugins/paid/jvdluk-pro-vibration.md) — JVDLUK
@@ -104,6 +105,7 @@ Plugins published and maintained by the NativePHP team (Bifrost Technology & cor
 - [AdMob](plugins/free/blessedzulu-nativephp-admob.md) — Blessed Zulu
 - [All Permission Handler](plugins/free/bhargavdetroja-nativephp-all-permission-handle.md) — Bhargav Detroja
 - [Android Launcher](plugins/free/kevinbatdorf-nativephp-launcher.md) — Kevin Batdorf
+- [APK Updater](plugins/free/homeside-nativephp-apk-updater.md) — goldrak (HomeSide)
 - [App Guard](plugins/free/firstlightui-app-guard.md) — Wojt Janowski
 - [App Lifecycle](plugins/free/djurovicigoor-app-lifecycle.md) — Igor Djurovic
 - [App Shortcuts](plugins/free/firstlightui-app-shortcuts.md) — Wojt Janowski
@@ -155,6 +157,7 @@ Plugins published and maintained by the NativePHP team (Bifrost Technology & cor
 - [No Screenshot](plugins/free/codingwithrk-no-screenshot.md) — CodingwithRK
 - [Offline Sync](plugins/free/kromaric-offlinesync.md) — Kromaric
 - [Package Info](plugins/free/codingwithrk-package-info.md) — CodingwithRK
+- [Parallax](plugins/free/shortdramadb-nativephp-parallax.md) — MatseVH
 - [Play Games Services](plugins/free/bhargavdetroja-nativephp-play-games-services.md) — Bhargav Detroja
 - [Push Notifications](plugins/free/fatlum-nativephp-push.md) — Fatlum Gjinofci
 - [Push Notifications](plugins/free/guppylab-plugin-push.md) — guppylab
