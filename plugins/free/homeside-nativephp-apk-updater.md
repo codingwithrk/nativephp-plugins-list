@@ -2,7 +2,7 @@
 name: "APK Updater"
 author: "goldrak (HomeSide)"
 price: "Free"
-version: "1.0.0"
+version: "1.0.1"
 license: "MIT"
 github: "https://github.com/HomeSideApp/nativephp-apk-updater"
 support: "https://nativephp.com/plugins/homeside/nativephp-apk-updater"
