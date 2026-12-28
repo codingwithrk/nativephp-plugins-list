@@ -2,7 +2,7 @@
 name: "SMS Reader"
 author: "Anthony Tendwa"
 price: "Free"
-version: "1.0.0"
+version: "1.1.0"
 license: "MIT"
 github: "https://github.com/atendwa/nativephp-sms-reader"
 compatibility:
