@@ -47,6 +47,7 @@
 - /plugins/paid/all1web-nativephp-widgets: Neo Nos
 - /plugins/paid/codypchristian-nativephp-iap: Cody P Christian
 - /plugins/paid/developernauts-nativephp-inapp-purchases: Developernauts
+- /plugins/paid/victorycodedeve-layoutkit: Efekpogua Victory
 - /plugins/paid/vos-nativephp-live-activities: Pauline Vos
 - /plugins/paid/partek-media-pipeline: Paul (PARTek)
 - /plugins/paid/srwiez-nativephp-mobile-calendar: Eser Deniz

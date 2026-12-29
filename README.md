@@ -61,6 +61,7 @@ Plugins published and maintained by the NativePHP team (Bifrost Technology & cor
 - [Home Screen Widgets](plugins/paid/all1web-nativephp-widgets.md) — Neo Nos
 - [IAP Apple & Google](plugins/paid/codypchristian-nativephp-iap.md) — Cody P Christian
 - [In-App Purchases](plugins/paid/developernauts-nativephp-inapp-purchases.md) — Developernauts
+- [LayoutKit](plugins/paid/victorycodedeve-layoutkit.md) — Efekpogua Victory
 - [Live Activities](plugins/paid/vos-nativephp-live-activities.md) — Pauline Vos
 - [Media Pipeline](plugins/paid/partek-media-pipeline.md) — Paul (PARTek)
 - [Mobile Calendar](plugins/paid/srwiez-nativephp-mobile-calendar.md) — Eser Deniz

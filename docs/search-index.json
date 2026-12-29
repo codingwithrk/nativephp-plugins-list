@@ -308,6 +308,13 @@
         "headings": "Features Installation PHP Usage JavaScript Usage API Methods Compatibility Notes"
     },
     {
+        "title": "LayoutKit",
+        "description": "Efekpogua Victory",
+        "url": "/plugins/paid/victorycodedeve-layoutkit",
+        "content": "AuthorEfekpogua VictoryPlugin TypeCommunity PluginPrice$49Versionv1.1.1LicenseProprietaryNativePHP^4.7PHP^8.3iOS18.0+Android26+Buy on NativePHP → Native navigation presentation components for NativePHP Mobile. LayoutKit customizes the native bottom tab bar, while NativePHP keeps handling routing, tab selection, navigation stacks, and back behavior. Price: $49 one-time, or $35 with NativePHP Ultra. Features 11 tab bar presentations for Android and iOS Appearance customization — style the native bottom tab bar Selection animations for tab changes Responsive layout support Platform overrides — tune Android and iOS separately Configure from PHP or NativePHP Blade views Installation Premium plugins are installed from the NativePHP plugins repository and need your license credentials (found in your NativePHP Purchased Plugins dashboard). composer config repositories.nativephp-plugins composer https://plugins.nativephp.com composer config http-basic.plugins.nativephp.com your@email.com your-license-key php artisan vendor:publish --tag=nativephp-plugins-provider composer require victorycodedeve/layoutkit php artisan native:plugin:register victorycodedeve/layoutkit Documentation Getting started Tab styles Reusable configurations and Blade Examples API reference",
+        "headings": "Features Installation Documentation"
+    },
+    {
         "title": "Live Activities",
         "description": "Pauline Vos",
         "url": "/plugins/paid/vos-nativephp-live-activities",
