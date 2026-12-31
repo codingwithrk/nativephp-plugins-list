@@ -2,7 +2,7 @@
 name: "Contacts Picker"
 author: "Mohammad Shoriful Islam Ronju"
 price: "Free"
-version: "1.1.0"
+version: "1.1.1"
 license: "MIT"
 github: "https://github.com/smronju/nativephp-contacts-picker"
 support: "https://github.com/smronju/nativephp-contacts-picker/issues"

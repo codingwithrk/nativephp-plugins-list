@@ -2,7 +2,7 @@
 name: "Routing"
 author: "guppylab"
 price: "$49"
-version: "4.3.2"
+version: "4.3.3"
 license: "Proprietary"
 source: "https://nativephp.com/plugins/guppylab/routing"
 support: "https://nativephp.com/plugins/guppylab/routing"
